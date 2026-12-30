@@ -1,0 +1,22 @@
+[package]
+name = "mixed-search-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+mixed-search-core = { path = "../crates/core" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tauri = { version = "2", features = [] }
+# opens a page in the user's browser
+open = "5"
+
+[features]
+# the pages are built in; without it the window looks for a development server
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

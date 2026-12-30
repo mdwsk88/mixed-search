@@ -1,0 +1,38 @@
+混合搜索
+
+桌面应用：检测电脑上的 AI 客户端（Claude Code、Codex 等），一键装上一个 MCP 搜索程序；每次搜索同时问几家搜索源，去重后交给 AI。
+
+## 已定的事
+- 至少两家搜索源是核心设计，不放宽。
+- 界面大道至简：交叠的圆、一个搜索框、几个策略按钮，浅色。
+- 用 Rust：每个 AI 会话都会起一个搜索进程，要小、要快。
+
+## 结构
+- `crates/core`：搜索源、合并、配置、客户端检测和接入。全部逻辑都在这里。
+- `crates/mcp`：客户端启动的 MCP 程序，标准输入输出，只有一个工具 `web_search`。
+- `app`：Tauri 2 窗口。`src/desk.rs` 是逻辑，`src/main.rs` 只是命令表，`ui/` 是没有框架的网页。
+- 数据在 `~/Library/Application Support/MixedSearch`（`MIXED_SEARCH_HOME` 可改）：`settings.json`、`keys.json`（仅本人可读）、`bin/`（MCP 程序的副本，客户端指向它）、`backups/`（改客户端配置前的备份，各留 5 份）。
+
+## 规矩
+- 密钥不打印、不记日志、不进报错，也不传给窗口（窗口只知道「有没有」）。
+- 搜索结果是别人写的文字，界面里只用 textContent 放进去。
+- 改客户端配置只动自己那一条，注释和格式不变；读不懂的文件不碰。
+- 接入时关掉客户端自带的搜索（Claude Code、Codex），断开时恢复。
+- Claude Desktop 会把 `claude_desktop_config.json` 里的 MCP 带进它的 Code 标签页，终端的 `claude` 不读这份文件。它的 Code 标签页自带的搜索由 `~/.claude/settings.json` 管，只随「Claude Code」那一行开关。网关模式另有一份 `Claude-3p` 配置，接入时一起写。
+- 界面上的分数只写实测过的，没测过就不写。
+- 和 JS 版对照请求时，不要滤掉看似无关的请求头：Keenable 免密钥时没有 `X-Keenable-Title` 就拒绝，当初正是被滤掉才没发现。
+
+## 数字从哪来
+80 道有明确答案的题（中文 34、英文 46，满分 147）：找到该找的网站 1 分，问具体事实的再加 1 分。每家 6 条，2026 年 10 月和 12 月测。
+- 默认两家给 4、6、10、12 条：138、144、145、145。另外 7 种搭配要 10 条才接近各自的上限，所以「自动」是 6 和 10。
+- 内容去重：正文重叠八成以上算同一内容，33 题里认出 48 条重复，一分没掉；放到七成会把两个版本的文档当成一篇。
+
+## 命令
+```bash
+export PATH=$HOME/.cargo/bin:$PATH
+cargo test --workspace
+scripts/bundle.sh                         # 打包到 dist/混合搜索.app
+MIXED_SEARCH_SIGN=<证书> scripts/bundle.sh   # 用自己的证书签名，只给本机用：证书里有真名
+node scripts/golden.mjs <magpie-search-mix 的文件夹>   # 重新生成和 JS 版的对照数据
+```
+发布用的包不带证书签名：`ditto -c -k --norsrc --noextattr --keepParent dist/混合搜索.app dist/MixedSearch-<版本>-macos-arm64.zip`

@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "tavily",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.tavily.com/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "max_results": 6,
+    "search_depth": "basic"
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "content": "正文 <em>一</em>"
+    },
+    {
+     "title": "",
+     "url": "https://example.com/b",
+     "content": "长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长",
+     "published_date": "2026-12-01"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "正文 一",
+    "age": ""
+   },
+   {
+    "title": "https://example.com/b",
+    "url": "https://example.com/b",
+    "text": "长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长…",
+    "age": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "tavily",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "max_results": 12,
+    "search_depth": "basic"
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "content": "正文 <em>一</em>"
+    },
+    {
+     "title": "",
+     "url": "https://example.com/b",
+     "content": "长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长",
+     "published_date": "2026-12-01"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "正文 一",
+    "age": ""
+   },
+   {
+    "title": "https://example.com/b",
+    "url": "https://example.com/b",
+    "text": "长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长…",
+    "age": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "brave",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "GET",
+   "url": "https://api.search.brave.com/res/v1/web/search?q=%E9%B8%BF%E8%92%99+ArkTS+%E5%8F%8C%E5%90%91%E5%90%8C%E6%AD%A5+%26+%3C%E8%A3%85%E9%A5%B0%E5%99%A8%3E+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+&count=6",
+   "headers": {
+    "x-subscription-token": "k-1"
+   },
+   "body": null
+  },
+  "reply": {
+   "web": {
+    "results": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "description": "d &lt;x&gt; &#20013;&#x6587;",
+      "page_age": "2026-11-02"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "d <x> 中文",
+    "age": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "id": "brave",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "GET",
+   "url": "https://gw.example.com/base/res/v1/web/search?q=with+own+address&count=12",
+   "headers": {
+    "x-subscription-token": "k-1"
+   },
+   "body": null
+  },
+  "reply": {
+   "web": {
+    "results": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "description": "d &lt;x&gt; &#20013;&#x6587;",
+      "page_age": "2026-11-02"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "d <x> 中文",
+    "age": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "id": "exa",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.exa.ai/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "numResults": 6,
+    "contents": {
+     "text": {
+      "maxCharacters": 1500
+     }
+    }
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "text": "t",
+     "publishedDate": "2026-01-02"
+    },
+    {
+     "title": "s",
+     "url": "https://example.com/s",
+     "summary": "sum"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "t",
+    "age": "2026-01-02"
+   },
+   {
+    "title": "s",
+    "url": "https://example.com/s",
+    "text": "sum",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "exa",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "query": "with own address",
+    "numResults": 12,
+    "contents": {
+     "text": {
+      "maxCharacters": 1500
+     }
+    }
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "text": "t",
+     "publishedDate": "2026-01-02"
+    },
+    {
+     "title": "s",
+     "url": "https://example.com/s",
+     "summary": "sum"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "t",
+    "age": "2026-01-02"
+   },
+   {
+    "title": "s",
+    "url": "https://example.com/s",
+    "text": "sum",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "firecrawl",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.firecrawl.dev/v2/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "limit": 6
+   }
+  },
+  "reply": {
+   "data": {
+    "web": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "markdown": "md"
+     },
+     {
+      "title": "d",
+      "url": "https://example.com/d",
+      "description": "desc"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "md",
+    "age": ""
+   },
+   {
+    "title": "d",
+    "url": "https://example.com/d",
+    "text": "desc",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "firecrawl",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v2/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "limit": 12
+   }
+  },
+  "reply": {
+   "data": {
+    "web": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "markdown": "md"
+     },
+     {
+      "title": "d",
+      "url": "https://example.com/d",
+      "description": "desc"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "md",
+    "age": ""
+   },
+   {
+    "title": "d",
+    "url": "https://example.com/d",
+    "text": "desc",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "you",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://ydc-index.io/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "count": 6
+   }
+  },
+  "reply": {
+   "results": {
+    "web": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippets": [
+       "一",
+       "二"
+      ],
+      "page_age": "2026-10-10T00:00:00"
+     },
+     {
+      "title": "x",
+      "url": "https://example.com/x",
+      "description": "only"
+     }
+    ],
+    "news": [
+     {
+      "title": "n",
+      "url": "https://example.com/n",
+      "snippets": [],
+      "description": "nd"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "一 二",
+    "age": "2026-10-10T00:00:00"
+   },
+   {
+    "title": "x",
+    "url": "https://example.com/x",
+    "text": "only",
+    "age": ""
+   },
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "nd",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "you",
+  "key": "",
+  "own": "",
+  "n": 6,
+  "query": "short one",
+  "request": {
+   "method": "GET",
+   "url": "https://api.you.com/v1/agents/search?query=short+one&count=6",
+   "headers": {},
+   "body": null
+  },
+  "reply": {
+   "results": {
+    "web": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippets": [
+       "一",
+       "二"
+      ],
+      "page_age": "2026-10-10T00:00:00"
+     },
+     {
+      "title": "x",
+      "url": "https://example.com/x",
+      "description": "only"
+     }
+    ],
+    "news": [
+     {
+      "title": "n",
+      "url": "https://example.com/n",
+      "snippets": [],
+      "description": "nd"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "一 二",
+    "age": "2026-10-10T00:00:00"
+   },
+   {
+    "title": "x",
+    "url": "https://example.com/x",
+    "text": "only",
+    "age": ""
+   },
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "nd",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "you",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "query": "with own address",
+    "count": 12
+   }
+  },
+  "reply": {
+   "results": {
+    "web": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippets": [
+       "一",
+       "二"
+      ],
+      "page_age": "2026-10-10T00:00:00"
+     },
+     {
+      "title": "x",
+      "url": "https://example.com/x",
+      "description": "only"
+     }
+    ],
+    "news": [
+     {
+      "title": "n",
+      "url": "https://example.com/n",
+      "snippets": [],
+      "description": "nd"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "一 二",
+    "age": "2026-10-10T00:00:00"
+   },
+   {
+    "title": "x",
+    "url": "https://example.com/x",
+    "text": "only",
+    "age": ""
+   },
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "nd",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "deepseek",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.deepseek.com/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问",
+    "count": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "summary": "摘要",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "摘要",
+    "age": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "deepseek",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "count": 12
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "summary": "摘要",
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "摘要",
+    "age": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "volcengine",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://open.feedcoopapi.com/search_api/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "Query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "SearchType": "web",
+    "Count": 6,
+    "Filter": {
+     "NeedUrl": true
+    }
+   }
+  },
+  "reply": {
+   "Result": {
+    "WebResults": [
+     {
+      "Title": "t",
+      "Url": "https://example.com/v",
+      "Summary": "  ",
+      "Snippet": "sn",
+      "PublishTime": "1970-01-01T08:00:00+08:00"
+     },
+     {
+      "Title": "u",
+      "Url": "https://example.com/w",
+      "Summary": "su",
+      "PublishTime": "2026-09-09"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/v",
+    "text": "sn",
+    "age": ""
+   },
+   {
+    "title": "u",
+    "url": "https://example.com/w",
+    "text": "su",
+    "age": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": "volcengine",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search_api/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "Query": "with own address",
+    "SearchType": "web",
+    "Count": 12,
+    "Filter": {
+     "NeedUrl": true
+    }
+   }
+  },
+  "reply": {
+   "Result": {
+    "WebResults": [
+     {
+      "Title": "t",
+      "Url": "https://example.com/v",
+      "Summary": "  ",
+      "Snippet": "sn",
+      "PublishTime": "1970-01-01T08:00:00+08:00"
+     },
+     {
+      "Title": "u",
+      "Url": "https://example.com/w",
+      "Summary": "su",
+      "PublishTime": "2026-09-09"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/v",
+    "text": "sn",
+    "age": ""
+   },
+   {
+    "title": "u",
+    "url": "https://example.com/w",
+    "text": "su",
+    "age": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": "wsa",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.wsa.cloud.tencent.com/SearchPro",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "Query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "Cnt": 10
+   }
+  },
+  "reply": {
+   "Response": {
+    "Pages": [
+     "{\"title\":\"同题\",\"url\":\"https://example.com/q\",\"passage\":\"同题\",\"content\":\"正文\",\"date\":\"2026-08-08\"}",
+     "not json",
+     "{\"title\":\"b\",\"url\":\"https://example.com/r\",\"passage\":\"段落\"}"
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "同题",
+    "url": "https://example.com/q",
+    "text": "正文",
+    "age": "2026-08-08"
+   },
+   {
+    "title": "b",
+    "url": "https://example.com/r",
+    "text": "段落",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "wsa",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/SearchPro",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "Query": "with own address",
+    "Cnt": 20
+   }
+  },
+  "reply": {
+   "Response": {
+    "Pages": [
+     "{\"title\":\"同题\",\"url\":\"https://example.com/q\",\"passage\":\"同题\",\"content\":\"正文\",\"date\":\"2026-08-08\"}",
+     "not json",
+     "{\"title\":\"b\",\"url\":\"https://example.com/r\",\"passage\":\"段落\"}"
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "同题",
+    "url": "https://example.com/q",
+    "text": "正文",
+    "age": "2026-08-08"
+   },
+   {
+    "title": "b",
+    "url": "https://example.com/r",
+    "text": "段落",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "searxng",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "GET",
+   "url": "https://gw.example.com/base/search?q=with+own+address&format=json",
+   "headers": {
+    "authorization": "Bearer k-1"
+   },
+   "body": null
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "content": "c",
+     "publishedDate": "2026-07-07"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": "2026-07-07"
+   }
+  ]
+ },
+ {
+  "id": "anysearch",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.anysearch.com/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "max_results": 6,
+    "format": "markdown"
+   }
+  },
+  "reply": {
+   "code": 0,
+   "data": {
+    "results": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "content": "c"
+     },
+     {
+      "title": "s",
+      "url": "https://example.com/s",
+      "snippet": "sn"
+     },
+     {
+      "title": "ftp",
+      "url": "ftp://example.com/x"
+     },
+     {
+      "title": "login",
+      "url": "https://u:p@example.com/"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": ""
+   },
+   {
+    "title": "s",
+    "url": "https://example.com/s",
+    "text": "sn",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "anysearch",
+  "key": "",
+  "own": "",
+  "n": 6,
+  "query": "short one",
+  "request": {
+   "method": "POST",
+   "url": "https://api.anysearch.com/v1/search",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "short one",
+    "max_results": 6,
+    "format": "markdown"
+   }
+  },
+  "reply": {
+   "code": 0,
+   "data": {
+    "results": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "content": "c"
+     },
+     {
+      "title": "s",
+      "url": "https://example.com/s",
+      "snippet": "sn"
+     },
+     {
+      "title": "ftp",
+      "url": "ftp://example.com/x"
+     },
+     {
+      "title": "login",
+      "url": "https://u:p@example.com/"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": ""
+   },
+   {
+    "title": "s",
+    "url": "https://example.com/s",
+    "text": "sn",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "anysearch",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "max_results": 10,
+    "format": "markdown"
+   }
+  },
+  "reply": {
+   "code": 0,
+   "data": {
+    "results": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "content": "c"
+     },
+     {
+      "title": "s",
+      "url": "https://example.com/s",
+      "snippet": "sn"
+     },
+     {
+      "title": "ftp",
+      "url": "ftp://example.com/x"
+     },
+     {
+      "title": "login",
+      "url": "https://u:p@example.com/"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": ""
+   },
+   {
+    "title": "s",
+    "url": "https://example.com/s",
+    "text": "sn",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "bocha",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.bochaai.com/v1/web-search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "count": 6,
+    "summary": false
+   }
+  },
+  "reply": {
+   "code": 200,
+   "data": {
+    "webPages": {
+     "value": [
+      {
+       "name": "n",
+       "url": "https://example.com/n",
+       "snippet": "s",
+       "datePublished": "2026-06-06"
+      },
+      {
+       "name": "m",
+       "url": "https://example.com/m",
+       "snippet": "s",
+       "dateLastCrawled": "2026-05-05"
+      },
+      {
+       "title": "ftp",
+       "url": "ftp://example.com/x"
+      },
+      {
+       "title": "login",
+       "url": "https://u:p@example.com/"
+      }
+     ]
+    }
+   }
+  },
+  "pages": [
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "s",
+    "age": "2026-06-06"
+   },
+   {
+    "title": "m",
+    "url": "https://example.com/m",
+    "text": "s",
+    "age": "2026-05-05"
+   }
+  ]
+ },
+ {
+  "id": "bocha",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/web-search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "count": 12,
+    "summary": false
+   }
+  },
+  "reply": {
+   "code": 200,
+   "data": {
+    "webPages": {
+     "value": [
+      {
+       "name": "n",
+       "url": "https://example.com/n",
+       "snippet": "s",
+       "datePublished": "2026-06-06"
+      },
+      {
+       "name": "m",
+       "url": "https://example.com/m",
+       "snippet": "s",
+       "dateLastCrawled": "2026-05-05"
+      },
+      {
+       "title": "ftp",
+       "url": "ftp://example.com/x"
+      },
+      {
+       "title": "login",
+       "url": "https://u:p@example.com/"
+      }
+     ]
+    }
+   }
+  },
+  "pages": [
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "s",
+    "age": "2026-06-06"
+   },
+   {
+    "title": "m",
+    "url": "https://example.com/m",
+    "text": "s",
+    "age": "2026-05-05"
+   }
+  ]
+ },
+ {
+  "id": "jina",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://s.jina.ai/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json",
+    "x-respond-with": "no-content"
+   },
+   "body": {
+    "q": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "num": 6
+   }
+  },
+  "reply": {
+   "code": 200,
+   "status": 20000,
+   "data": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "description": "d",
+     "publishedTime": "2026-04-04"
+    },
+    {
+     "title": "ftp",
+     "url": "ftp://example.com/x"
+    },
+    {
+     "title": "login",
+     "url": "https://u:p@example.com/"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "d",
+    "age": "2026-04-04"
+   }
+  ]
+ },
+ {
+  "id": "jina",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json",
+    "x-respond-with": "no-content"
+   },
+   "body": {
+    "q": "with own address",
+    "num": 12
+   }
+  },
+  "reply": {
+   "code": 200,
+   "status": 20000,
+   "data": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "description": "d",
+     "publishedTime": "2026-04-04"
+    },
+    {
+     "title": "ftp",
+     "url": "ftp://example.com/x"
+    },
+    {
+     "title": "login",
+     "url": "https://u:p@example.com/"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "d",
+    "age": "2026-04-04"
+   }
+  ]
+ },
+ {
+  "id": "kagi",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://kagi.com/api/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "workflow": "search",
+    "limit": 6
+   }
+  },
+  "reply": {
+   "data": {
+    "search": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippet": "s",
+      "time": "2026-03-03"
+     },
+     {
+      "title": "ftp",
+      "url": "ftp://example.com/x"
+     },
+     {
+      "title": "login",
+      "url": "https://u:p@example.com/"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2026-03-03"
+   }
+  ]
+ },
+ {
+  "id": "kagi",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/api/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "workflow": "search",
+    "limit": 12
+   }
+  },
+  "reply": {
+   "data": {
+    "search": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippet": "s",
+      "time": "2026-03-03"
+     },
+     {
+      "title": "ftp",
+      "url": "ftp://example.com/x"
+     },
+     {
+      "title": "login",
+      "url": "https://u:p@example.com/"
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2026-03-03"
+   }
+  ]
+ },
+ {
+  "id": "keenable",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.keenable.ai/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1",
+    "x-keenable-title": "mixed-search"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "max_results": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "published_at": "2026-02-02"
+    },
+    {
+     "title": "d",
+     "url": "https://example.com/d",
+     "description": "desc"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2026-02-02"
+   },
+   {
+    "title": "d",
+    "url": "https://example.com/d",
+    "text": "desc",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "keenable",
+  "key": "",
+  "own": "",
+  "n": 6,
+  "query": "short one",
+  "request": {
+   "method": "POST",
+   "url": "https://api.keenable.ai/v1/search/public",
+   "headers": {
+    "content-type": "application/json",
+    "x-keenable-title": "mixed-search"
+   },
+   "body": {
+    "query": "short one",
+    "max_results": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "published_at": "2026-02-02"
+    },
+    {
+     "title": "d",
+     "url": "https://example.com/d",
+     "description": "desc"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2026-02-02"
+   },
+   {
+    "title": "d",
+    "url": "https://example.com/d",
+    "text": "desc",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "keenable",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1",
+    "x-keenable-title": "mixed-search"
+   },
+   "body": {
+    "query": "with own address",
+    "max_results": 12
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "published_at": "2026-02-02"
+    },
+    {
+     "title": "d",
+     "url": "https://example.com/d",
+     "description": "desc"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2026-02-02"
+   },
+   {
+    "title": "d",
+    "url": "https://example.com/d",
+    "text": "desc",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "linkup",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.linkup.so/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "q": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "depth": "fast",
+    "outputType": "searchResults",
+    "maxResults": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "name": "n",
+     "url": "https://example.com/n",
+     "content": "c",
+     "type": "text"
+    },
+    {
+     "name": "i",
+     "url": "https://example.com/i.png",
+     "type": "image"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "linkup",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "q": "with own address",
+    "depth": "fast",
+    "outputType": "searchResults",
+    "maxResults": 12
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "name": "n",
+     "url": "https://example.com/n",
+     "content": "c",
+     "type": "text"
+    },
+    {
+     "name": "i",
+     "url": "https://example.com/i.png",
+     "type": "image"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "n",
+    "url": "https://example.com/n",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "metaso",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://metaso.cn/api/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "q": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "scope": "webpage",
+    "size": 6,
+    "concise": true
+   }
+  },
+  "reply": {
+   "webpages": [
+    {
+     "title": "t",
+     "link": "https://example.com/l",
+     "snippet": "s",
+     "date": "2026-01-01"
+    },
+    {
+     "title": "u",
+     "url": "https://example.com/u",
+     "content": "c"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/l",
+    "text": "s",
+    "age": "2026-01-01"
+   },
+   {
+    "title": "u",
+    "url": "https://example.com/u",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "metaso",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/api/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "q": "with own address",
+    "scope": "webpage",
+    "size": 12,
+    "concise": true
+   }
+  },
+  "reply": {
+   "webpages": [
+    {
+     "title": "t",
+     "link": "https://example.com/l",
+     "snippet": "s",
+     "date": "2026-01-01"
+    },
+    {
+     "title": "u",
+     "url": "https://example.com/u",
+     "content": "c"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/l",
+    "text": "s",
+    "age": "2026-01-01"
+   },
+   {
+    "title": "u",
+    "url": "https://example.com/u",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "moonshot",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.moonshot.ai/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "text_query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "limit": 6
+   }
+  },
+  "reply": {
+   "search_results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "moonshot",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "text_query": "with own address",
+    "limit": 12
+   }
+  },
+  "reply": {
+   "search_results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "moonshot-cn",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.moonshot.cn/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "text_query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "limit": 6
+   }
+  },
+  "reply": {
+   "search_results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "moonshot-cn",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/tools/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "text_query": "with own address",
+    "limit": 12
+   }
+  },
+  "reply": {
+   "search_results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-12-12"
+   }
+  ]
+ },
+ {
+  "id": "ollama",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://ollama.com/api/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "max_results": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "content": "c"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "ollama",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/api/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "max_results": 10
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "content": "c"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "c",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "perplexity",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.perplexity.ai/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "max_results": 6,
+    "search_type": "web"
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "last_updated": "2025-11-11"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-11-11"
+   }
+  ]
+ },
+ {
+  "id": "perplexity",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "max_results": 12,
+    "search_type": "web"
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "last_updated": "2025-11-11"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-11-11"
+   }
+  ]
+ },
+ {
+  "id": "querit",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.querit.ai/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "count": 6
+   }
+  },
+  "reply": {
+   "error_code": 200,
+   "results": {
+    "result": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippet": "s",
+      "page_age": "2025-10-10"
+     },
+     {
+      "title": "z",
+      "url": "https://example.com/z",
+      "sentence": [
+       "甲",
+       "乙"
+      ]
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-10-10"
+   },
+   {
+    "title": "z",
+    "url": "https://example.com/z",
+    "text": "甲 乙",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "querit",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "count": 12
+   }
+  },
+  "reply": {
+   "error_code": 200,
+   "results": {
+    "result": [
+     {
+      "title": "双向 <b>同步</b> &amp; 绑定",
+      "url": "https://Example.com/a/?utm_source=x&id=1",
+      "snippet": "s",
+      "page_age": "2025-10-10"
+     },
+     {
+      "title": "z",
+      "url": "https://example.com/z",
+      "sentence": [
+       "甲",
+       "乙"
+      ]
+     }
+    ]
+   }
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-10-10"
+   },
+   {
+    "title": "z",
+    "url": "https://example.com/z",
+    "text": "甲 乙",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "serpapi",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "GET",
+   "url": "https://serpapi.com/search?engine=google&output=json&q=%E9%B8%BF%E8%92%99+ArkTS+%E5%8F%8C%E5%90%91%E5%90%8C%E6%AD%A5+%26+%3C%E8%A3%85%E9%A5%B0%E5%99%A8%3E+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+&api_key=k-1",
+   "headers": {},
+   "body": null
+  },
+  "reply": {
+   "search_metadata": {
+    "status": "Success"
+   },
+   "organic_results": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "date": "2025-09-09"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2025-09-09"
+   }
+  ]
+ },
+ {
+  "id": "serpapi",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "GET",
+   "url": "https://gw.example.com/base/search?engine=google&output=json&q=with+own+address&api_key=k-1",
+   "headers": {},
+   "body": null
+  },
+  "reply": {
+   "search_metadata": {
+    "status": "Success"
+   },
+   "organic_results": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "date": "2025-09-09"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2025-09-09"
+   }
+  ]
+ },
+ {
+  "id": "serper",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://google.serper.dev/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "q": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "num": 6
+   }
+  },
+  "reply": {
+   "organic": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "date": "2 days ago"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2 days ago"
+   }
+  ]
+ },
+ {
+  "id": "serper",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "q": "with own address",
+    "num": 12
+   }
+  },
+  "reply": {
+   "organic": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "date": "2 days ago"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2 days ago"
+   }
+  ]
+ },
+ {
+  "id": "stepfun",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.stepfun.com/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "n": 6
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "time": "2025-08-08"
+    },
+    {
+     "title": "c",
+     "url": "https://example.com/c",
+     "content": "co"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-08-08"
+   },
+   {
+    "title": "c",
+    "url": "https://example.com/c",
+    "text": "co",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "stepfun",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "n": 12
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "time": "2025-08-08"
+    },
+    {
+     "title": "c",
+     "url": "https://example.com/c",
+     "content": "co"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-08-08"
+   },
+   {
+    "title": "c",
+    "url": "https://example.com/c",
+    "text": "co",
+    "age": ""
+   }
+  ]
+ },
+ {
+  "id": "zai",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.z.ai/api/paas/v4/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "search_query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "search_engine": "search-prime",
+    "count": 6
+   }
+  },
+  "reply": {
+   "search_result": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "content": "c",
+     "publish_date": "2025-07-07"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "c",
+    "age": "2025-07-07"
+   }
+  ]
+ },
+ {
+  "id": "zai",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/api/paas/v4/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "search_query": "with own address",
+    "search_engine": "search-prime",
+    "count": 12
+   }
+  },
+  "reply": {
+   "search_result": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "content": "c",
+     "publish_date": "2025-07-07"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "c",
+    "age": "2025-07-07"
+   }
+  ]
+ },
+ {
+  "id": "zhipu",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://open.bigmodel.cn/api/paas/v4/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "search_query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+    "search_engine": "search_std",
+    "search_intent": false,
+    "count": 6
+   }
+  },
+  "reply": {
+   "search_result": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "content": "c",
+     "publish_date": "2025-07-07"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "c",
+    "age": "2025-07-07"
+   }
+  ]
+ },
+ {
+  "id": "zhipu",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/api/paas/v4/web_search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "search_query": "with own address",
+    "search_engine": "search_std",
+    "search_intent": false,
+    "count": 12
+   }
+  },
+  "reply": {
+   "search_result": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "content": "c",
+     "publish_date": "2025-07-07"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "c",
+    "age": "2025-07-07"
+   }
+  ]
+ },
+ {
+  "id": "search1api",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.search1api.com/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题",
+    "search_service": "google",
+    "max_results": 6,
+    "crawl_results": 0
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "published_date": "2025-06-06"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2025-06-06"
+   }
+  ]
+ },
+ {
+  "id": "search1api",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/search",
+   "headers": {
+    "authorization": "Bearer k-1",
+    "content-type": "application/json"
+   },
+   "body": {
+    "query": "with own address",
+    "search_service": "google",
+    "max_results": 12,
+    "crawl_results": 0
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "t",
+     "link": "https://example.com/t",
+     "snippet": "s",
+     "published_date": "2025-06-06"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "t",
+    "url": "https://example.com/t",
+    "text": "s",
+    "age": "2025-06-06"
+   }
+  ]
+ },
+ {
+  "id": "parallel",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "POST",
+   "url": "https://api.parallel.ai/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "objective": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题",
+    "search_queries": [
+     "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题"
+    ],
+    "mode": "fast",
+    "advanced_settings": {
+     "max_results": 6,
+     "excerpt_settings": {
+      "max_chars_per_result": 4000
+     }
+    }
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "excerpts": [
+      "甲",
+      "乙"
+     ],
+     "publish_date": "2025-05-05"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "甲 乙",
+    "age": "2025-05-05"
+   }
+  ]
+ },
+ {
+  "id": "parallel",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "POST",
+   "url": "https://gw.example.com/base/v1/search",
+   "headers": {
+    "content-type": "application/json",
+    "x-api-key": "k-1"
+   },
+   "body": {
+    "objective": "with own address",
+    "search_queries": [
+     "with own address"
+    ],
+    "mode": "fast",
+    "advanced_settings": {
+     "max_results": 12,
+     "excerpt_settings": {
+      "max_chars_per_result": 4000
+     }
+    }
+   }
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "excerpts": [
+      "甲",
+      "乙"
+     ],
+     "publish_date": "2025-05-05"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "甲 乙",
+    "age": "2025-05-05"
+   }
+  ]
+ },
+ {
+  "id": "tinyfish",
+  "key": "k-1",
+  "own": "",
+  "n": 6,
+  "query": "鸿蒙 ArkTS 双向同步 & <装饰器> 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 很长的问题 ",
+  "request": {
+   "method": "GET",
+   "url": "https://api.search.tinyfish.ai/?query=%E9%B8%BF%E8%92%99+ArkTS+%E5%8F%8C%E5%90%91%E5%90%8C%E6%AD%A5+%26+%3C%E8%A3%85%E9%A5%B0%E5%99%A8%3E+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98+%E5%BE%88%E9%95%BF%E7%9A%84%E9%97%AE%E9%A2%98&domain_type=web",
+   "headers": {
+    "x-api-key": "k-1"
+   },
+   "body": null
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-04-04"
+    },
+    {
+     "title": "ftp",
+     "url": "ftp://example.com/x"
+    },
+    {
+     "title": "login",
+     "url": "https://u:p@example.com/"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-04-04"
+   }
+  ]
+ },
+ {
+  "id": "tinyfish",
+  "key": "k-1",
+  "own": "https://gw.example.com/base/",
+  "n": 12,
+  "query": "with own address",
+  "request": {
+   "method": "GET",
+   "url": "https://gw.example.com/base/?query=with+own+address&domain_type=web",
+   "headers": {
+    "x-api-key": "k-1"
+   },
+   "body": null
+  },
+  "reply": {
+   "results": [
+    {
+     "title": "双向 <b>同步</b> &amp; 绑定",
+     "url": "https://Example.com/a/?utm_source=x&id=1",
+     "snippet": "s",
+     "date": "2025-04-04"
+    },
+    {
+     "title": "ftp",
+     "url": "ftp://example.com/x"
+    },
+    {
+     "title": "login",
+     "url": "https://u:p@example.com/"
+    }
+   ]
+  },
+  "pages": [
+   {
+    "title": "双向 同步 & 绑定",
+    "url": "https://Example.com/a/?utm_source=x&id=1",
+    "text": "s",
+    "age": "2025-04-04"
+   }
+  ]
+ }
+]

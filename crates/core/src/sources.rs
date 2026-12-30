@@ -35,8 +35,9 @@ pub struct Source {
     /// A Chinese company's.
     pub cn: bool,
     /// What it found alone of what there was to find, in percent: in 34 Chinese and 46
-    /// English questions, six results each (2026-10 and 2026-12). None for one not measured.
-    pub score: Option<[u8; 2]>,
+    /// English questions, and in all; six results each (2026-10 and 2026-12). None for one
+    /// not measured.
+    pub score: Option<[u8; 3]>,
     /// The highest score of all in this language, with no key needed. The two together,
     /// six results in all, found 98 %; the best one alone 93 %.
     pub best: Option<Lang>,
@@ -55,19 +56,19 @@ const fn cn(mut x: Source) -> Source {
     x.cn = true;
     x
 }
-const fn scored(mut x: Source, score: [u8; 2]) -> Source {
+const fn scored(mut x: Source, score: [u8; 3]) -> Source {
     x.score = Some(score);
     x
 }
-const fn best(mut x: Source, lang: Lang, score: [u8; 2]) -> Source {
+const fn best(mut x: Source, lang: Lang, score: [u8; 3]) -> Source {
     x.best = Some(lang);
     free(scored(x, score))
 }
 
 /// In the order they are offered in, and taken in by a strategy.
 pub static SOURCES: [Source; 31] = [
-    best(s("keenable", "Keenable", "https://api.keenable.ai", &["/v1/search", "/v1/search/public"], "https://keenable.ai/login"), Zh, [92, 93]),
-    scored(cn(s("deepseek", "DeepSeek", "https://api.deepseek.com", &["/v1/tools/search"], "https://platform.deepseek.com/api_keys")), [86, 73]),
+    best(s("keenable", "Keenable", "https://api.keenable.ai", &["/v1/search", "/v1/search/public"], "https://keenable.ai/login"), Zh, [92, 93, 93]),
+    scored(cn(s("deepseek", "DeepSeek", "https://api.deepseek.com", &["/v1/tools/search"], "https://platform.deepseek.com/api_keys")), [86, 73, 79]),
     cn(s("volcengine", "豆包搜索", "https://open.feedcoopapi.com", &["/search_api/web_search"], "https://console.volcengine.com/search-infinity/web-search")),
     cn(s("bocha", "博查", "https://api.bochaai.com", &["/v1/web-search"], "https://open.bochaai.com")),
     cn(s("wsa", "元宝搜索", "https://api.wsa.cloud.tencent.com", &["/SearchPro"], "https://console.cloud.tencent.com/wsapi")),
@@ -77,8 +78,8 @@ pub static SOURCES: [Source; 31] = [
     cn(s("moonshot-cn", "Moonshot 中国站", "https://api.moonshot.cn", &["/v1/tools/search"], "https://platform.moonshot.cn/console/api-keys")),
     cn(s("stepfun", "阶跃星辰", "https://api.stepfun.com", &["/v1/search"], "https://platform.stepfun.com")),
     free(s("anysearch", "AnySearch", "https://api.anysearch.com", &["/v1/search"], "https://www.anysearch.com")),
-    best(s("parallel", "Parallel", "https://api.parallel.ai", &["/v1/search", "/mcp"], "https://platform.parallel.ai"), En, [91, 95]),
-    scored(s("tavily", "Tavily", "https://api.tavily.com", &["/search"], "https://app.tavily.com"), [81, 89]),
+    best(s("parallel", "Parallel", "https://api.parallel.ai", &["/v1/search", "/mcp"], "https://platform.parallel.ai"), En, [91, 95, 93]),
+    scored(s("tavily", "Tavily", "https://api.tavily.com", &["/search"], "https://app.tavily.com"), [81, 89, 86]),
     s("exa", "Exa", "https://api.exa.ai", &["/search"], "https://dashboard.exa.ai/api-keys"),
     s("brave", "Brave Search", "https://api.search.brave.com", &["/res/v1/web/search"], "https://api-dashboard.search.brave.com/app/keys"),
     s("firecrawl", "Firecrawl", "https://api.firecrawl.dev", &["/v2/search"], "https://www.firecrawl.dev/app/api-keys"),
@@ -95,9 +96,46 @@ pub static SOURCES: [Source; 31] = [
     s("zai", "Z.ai", "https://api.z.ai", &["/api/paas/v4/web_search"], "https://z.ai/manage-apikey/apikey-list"),
     s("zai-coding", "Z.ai 编程套餐", "https://api.z.ai", &["/api/mcp/web_search_prime/mcp"], "https://z.ai/manage-apikey/apikey-list"),
     free(s("tinyfish", "TinyFish", "https://api.search.tinyfish.ai/", &["/mcp"], "https://agent.tinyfish.ai/api-keys")),
-    free(scored(s("you", "You.com", "https://ydc-index.io", &["/v1/search", "/v1/agents/search"], "https://you.com/platform"), [88, 93])),
+    free(scored(s("you", "You.com", "https://ydc-index.io", &["/v1/search", "/v1/agents/search"], "https://you.com/platform"), [88, 93, 90])),
     Source { free: true, needs_address: true, ..s("searxng", "SearXNG", "", &["/search"], "https://docs.searxng.org") },
 ];
+
+/// What the measured ones found together, in percent of the same questions: with six results
+/// in all and with ten, over every order they may be asked in. The two best are in the order
+/// the usual mix has.
+static TOGETHER: [(&[&str], [u8; 2]); 25] = [
+    (&["keenable", "parallel"], [98, 99]),
+    (&["keenable", "deepseek"], [90, 94]),
+    (&["keenable", "tavily"], [94, 97]),
+    (&["keenable", "you"], [93, 96]),
+    (&["deepseek", "parallel"], [92, 95]),
+    (&["deepseek", "tavily"], [88, 93]),
+    (&["deepseek", "you"], [94, 95]),
+    (&["parallel", "tavily"], [95, 96]),
+    (&["parallel", "you"], [96, 96]),
+    (&["tavily", "you"], [93, 96]),
+    (&["keenable", "deepseek", "parallel"], [93, 97]),
+    (&["keenable", "deepseek", "tavily"], [92, 96]),
+    (&["keenable", "deepseek", "you"], [95, 96]),
+    (&["keenable", "parallel", "tavily"], [94, 98]),
+    (&["keenable", "parallel", "you"], [96, 98]),
+    (&["keenable", "tavily", "you"], [94, 97]),
+    (&["deepseek", "parallel", "tavily"], [93, 95]),
+    (&["deepseek", "parallel", "you"], [95, 97]),
+    (&["deepseek", "tavily", "you"], [92, 96]),
+    (&["parallel", "tavily", "you"], [96, 98]),
+    (&["keenable", "deepseek", "parallel", "tavily"], [93, 96]),
+    (&["keenable", "deepseek", "parallel", "you"], [95, 96]),
+    (&["keenable", "deepseek", "tavily", "you"], [94, 96]),
+    (&["keenable", "parallel", "tavily", "you"], [95, 98]),
+    (&["deepseek", "parallel", "tavily", "you"], [95, 97]),
+];
+
+/// The score of a mix that gives an AI so many results; None where one of them isn't measured.
+pub fn together(ids: &[&str], give: usize) -> Option<u8> {
+    let (_, score) = TOGETHER.iter().find(|(set, _)| set.len() == ids.len() && set.iter().all(|id| ids.contains(id)))?;
+    Some(score[(give >= 10) as usize])
+}
 
 pub fn source(id: &str) -> Option<&'static Source> {
     SOURCES.iter().find(|x| x.id == id)

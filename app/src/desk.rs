@@ -6,7 +6,7 @@ use mixed_search_core::{
     config::{self, Keys, Settings, Store, Strategy, plan},
     http::Http,
     mix::{self, MOST, Rests},
-    sources::{SOURCES, source},
+    sources::{SOURCES, source, together},
     why::Why,
 };
 use serde_json::{Value, json};
@@ -50,9 +50,12 @@ impl Desk {
             e["ready"] = json!(config::ask(s, &settings, &keys).is_some());
             e
         });
+        let mix = plan(&settings, &keys);
+        let asked: Vec<&str> = mix.ask[..mix.width].iter().map(|a| a.source.id).collect();
         json!({
             "strategy": settings.strategy,
-            "asked": asked(&settings, &keys),
+            "together": together(&asked, mix.keep),
+            "asked": asked,
             "give": settings.give,
             "usual": settings.strategy.usual(),
             "engines": engines.collect::<Vec<_>>(),
@@ -222,7 +225,7 @@ mod tests {
     fn it_works_untouched_and_says_no_key() {
         let (d, dir) = desk("state");
         let s = d.state();
-        assert_eq!((&s["strategy"], &s["asked"]), (&json!("both"), &json!(["keenable", "parallel"])));
+        assert_eq!((&s["strategy"], &s["asked"], &s["together"]), (&json!("both"), &json!(["keenable", "parallel"]), &json!(98)));
         assert_eq!(s["clients"].as_array().unwrap().len(), 2);
         assert!(!dir.join("ours").exists(), "looking wrote something");
         assert_eq!((&s["give"], &s["usual"]), (&Value::Null, &json!(6)));
@@ -256,7 +259,9 @@ mod tests {
         d.strategy(Strategy::Own).unwrap();
         assert_eq!(d.state()["asked"], json!(["deepseek", "parallel"]));
         d.address("searxng", "192.168.1.5:8080/").unwrap();
+        assert_eq!(d.state()["together"], 95);
         d.own(vec!["searxng".into(), "parallel".into()]).unwrap();
+        assert_eq!(d.state()["together"], Value::Null);
         assert!(d.address("searxng", "not an address").is_err());
         fs::remove_dir_all(dir).unwrap();
     }

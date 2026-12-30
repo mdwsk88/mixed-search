@@ -6,14 +6,15 @@
 
 目前只有 Apple 芯片的 Mac 版。
 
-![首页：两个交叠的圆、一个搜索框、三种策略](docs/home.png)
+![首页：每家单独多少分、合起来多少分，下面是搜索框](docs/home.png)
 
 ## 能做什么
 
 - **一键接入 AI 客户端。** 自动找出你装了哪些（Claude Code、Codex、Claude Desktop、Cursor、Antigravity、OpenCode、Kimi Code、WorkBuddy、Gemini CLI、GitHub Copilot CLI、VS Code、Windsurf、Devin、Kiro、Factory Droid、Junie），每个一个开关。改配置前先备份，只动自己那一条。
 - **几家一起问。** 一共 31 家可选。两家都找到的网页只给一次；换了网址、内容一样的也只给一次。
 - **一家出问题不耽误。** 限流、太慢或没找到时，换别家顶上。
-- **看得见过程。** 可以看每家各给了什么，也可以看 AI 实际拿到了什么。
+- **看得见过程。** 可以看每家各给了什么、哪些是几家都有的，也可以看 AI 实际拿到了什么。
+- **搭配值不值，有分数。** 测过的搜索源，单独多少分、随便怎么搭合起来多少分，都直接显示。
 
 ![一次搜索：每家找到的并排放](docs/result.png)
 

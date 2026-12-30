@@ -10,35 +10,39 @@
 <body data-view="home">
 <header data-tauri-drag-region>
 <h1 data-tauri-drag-region>混合搜索</h1>
-<button type="button" class="edge" id="open-engines">引擎和密钥</button>
-<button type="button" class="edge" id="open-clients">接入客户端<span class="num muted" id="linked"></span></button>
+<button type="button" id="mark" title="回到首页" aria-label="回到首页"><i class="ink c0"></i><i class="ink c1"></i></button>
+<div id="bar" data-tauri-drag-region></div>
+<button type="button" class="quiet" id="open-engines">引擎与密钥</button>
+<button type="button" class="quiet" id="open-clients">客户端<span class="num" id="linked"></span></button>
 </header>
 
-<main>
-<div id="circles" role="group" aria-label="正在用的搜索源"></div>
-<h2 id="headline"></h2>
+<main id="home">
+<div id="stage">
+<div id="discs" role="group" aria-label="正在用的搜索源"></div>
+<p id="together"></p>
+</div>
 <form id="ask" role="search">
-<input id="query" aria-label="搜索内容" placeholder="试一次，看看每家给了什么" autocomplete="off" autocapitalize="off" spellcheck="false">
-<button type="button" class="edge" id="mode"></button>
-<button class="solid">一起问</button>
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.6" cy="10" r="5.4"/><circle cx="13" cy="10" r="5.4"/><path d="M17.2 14.2l4 4"/></svg>
+<input id="query" aria-label="搜索内容" placeholder="搜点什么" autocomplete="off" autocapitalize="off" spellcheck="false">
+<button class="strong">一起问</button>
 </form>
-<div id="strategies" role="group" aria-label="混合策略"></div>
-<p id="about" class="muted"></p>
-<label id="give" class="muted"></label>
-<section id="welcome" aria-label="接入客户端" hidden></section>
-<section id="result" aria-label="搜索结果"></section>
+<div id="controls"><div id="strategies" class="tabs" role="group" aria-label="混合策略"></div><label id="give"></label></div>
+<p id="about"></p>
 </main>
 
+<main id="result"></main>
+<footer id="welcome"></footer>
+
 <dialog id="clients" tabindex="-1" aria-labelledby="clients-title">
-<div class="top"><h2 id="clients-title">接入客户端</h2><button type="button" class="edge small" data-close>完成</button></div>
-<p class="muted" id="clients-about"></p>
+<div class="top"><h2 id="clients-title">客户端</h2><button type="button" class="quiet" data-close>完成</button></div>
+<p class="soft" id="clients-about"></p>
 <ul id="client-list"></ul>
 <button type="button" id="connect-all"></button>
 </dialog>
 
 <dialog id="engines" tabindex="-1" aria-labelledby="engines-title">
-<div class="top"><h2 id="engines-title"></h2><button type="button" class="edge small" data-close>完成</button></div>
-<p class="muted" id="engines-about"></p>
+<div class="top"><h2 id="engines-title"></h2><button type="button" class="quiet" data-close>完成</button></div>
+<p class="soft" id="engines-about"></p>
 <div id="engine-list"></div>
 </dialog>
 

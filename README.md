@@ -6,14 +6,15 @@ One search for all the AI clients on your computer. Each search asks two or more
 
 A small app for Macs with Apple silicon. Its window is in Chinese (混合搜索).
 
-![The window: two engines that overlap, a search box, three ways to mix](docs/home.png)
+![The window: what each engine scores alone, what they score together, and a search box](docs/home.png)
 
 ## What it does
 
 - **Connects your AI clients.** It finds the ones you have (Claude Code, Codex, Claude Desktop, Cursor, Antigravity, OpenCode, Kimi Code, WorkBuddy, Gemini CLI, GitHub Copilot CLI, VS Code, Windsurf, Devin, Kiro, Factory Droid, Junie) and gives each a switch. It keeps a copy of a client's settings before it changes them, and touches only its own entry.
 - **Asks several engines at once.** There are 31 to choose from. A page two of them found is passed on once, and so is the same text under another address.
 - **Goes on when one fails.** One that is rate limited, too slow or finds nothing gives its place to another.
-- **Shows what each engine gave**, and what the AI gets of it.
+- **Shows what each engine gave**, what several of them found, and what the AI gets of it.
+- **Says what a mix is worth.** For the engines we measured, it shows the score of each alone and of any mix of them.
 
 ![A search: what each engine found, side by side](docs/result.png)
 

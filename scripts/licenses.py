@@ -16,7 +16,7 @@ print("Mixed Search\n")
 print((root / "LICENSE").read_text(), (root / "NOTICE.md").read_text(), sep="\n")
 print("=" * 78, "The Rust packages in it. The source of each is at https://crates.io/crates/<name>/<version>.", "=" * 78, sep="\n")
 texts, bare = collections.defaultdict(list), []
-for p in sorted((packages[i] for i in used - set(meta["workspace_members"])), key=lambda p: p["name"]):
+for p in sorted((packages[i] for i in used - set(meta["workspace_members"])), key=lambda p: (p["name"], p["version"])):
     said = f"{p['name']} {p['version']} ({p['license']})"
     folder = pathlib.Path(p["manifest_path"]).parent
     files = [f for f in sorted(folder.iterdir()) if f.is_file() and f.name.upper().startswith(("LICENSE", "LICENCE", "COPYING", "NOTICE", "COPYRIGHT", "UNLICENSE"))]

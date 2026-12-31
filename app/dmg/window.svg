@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<!-- behind the icons of the disk image: the window shows 640 × 452 of it, or 424 with Finder's path bar;
+the rest is there for a window made larger -->
+<rect width="1000" height="700" fill="#F8F9F7"/>
+<g style="isolation:isolate">
+<circle cx="224" cy="184" r="148" fill="#FBE285"/>
+<circle cx="416" cy="184" r="148" fill="#A3D0E6" style="mix-blend-mode:multiply"/>
+</g>
+<path d="M294 170H346M335 160L346 170L335 180" fill="none" stroke="#20262A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="PingFang SC" text-anchor="middle">
+<text x="320" y="367" font-size="16" font-weight="500" fill="#20262A">把左边拖到右边，就装好了</text>
+<text x="320" y="391" font-size="12" fill="#687076">第一次从「应用程序」文件夹里打开，之后程序列表里就有了</text>
+<text x="320" y="410" font-size="12" fill="#687076">被 macOS 拦住时，到「系统设置 › 隐私与安全性」点「仍要打开」</text>
+</g>
+</svg>

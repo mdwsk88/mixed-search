@@ -45,8 +45,8 @@ Measured in October and December 2026. The other engines haven't been measured, 
 
 ## Install
 
-1. Download the zip from [Releases](https://github.com/mdwsk88/mixed-search/releases), unzip it, and move the app to Applications.
-2. Apple hasn't checked the app, so macOS stops it the first time. Open System Settings › Privacy & Security, scroll down, and click Open Anyway.
+1. Download the dmg from [Releases](https://github.com/mdwsk88/mixed-search/releases), open it, and drag the app into Applications.
+2. The first time, open it from the Applications folder: the app list of macOS 26 shows it only after that. Apple hasn't checked the app, so macOS stops it. Open System Settings › Privacy & Security, scroll down, and click Open Anyway.
 3. Click 全部接入 to connect every client, or 自己选 to choose. New sessions have the search; Claude Desktop needs a restart.
 
 Connecting Claude Code or Codex also turns off its own web search, so that this one is used. 恢复 turns it back on, and so does disconnecting.

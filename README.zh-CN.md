@@ -45,8 +45,8 @@
 
 ## 安装
 
-1. 到 [Releases](https://github.com/mdwsk88/mixed-search/releases) 下载 zip，解压后把应用拖进「应用程序」。
-2. 应用没有经过苹果公证，第一次打开会被 macOS 拦住。打开「系统设置 › 隐私与安全性」，往下找到它，点「仍要打开」。
+1. 到 [Releases](https://github.com/mdwsk88/mixed-search/releases) 下载 dmg，打开后把应用拖进「应用程序」。
+2. 第一次从「应用程序」文件夹里打开：macOS 26 的程序列表要等它打开过一次才会显示。应用没有经过苹果公证，会被 macOS 拦住，到「系统设置 › 隐私与安全性」往下找到它，点「仍要打开」。
 3. 点「全部接入」，或者「自己选」。新开的会话生效；Claude Desktop 要重启一次。
 
 接入 Claude Code 或 Codex 时，会同时关掉它们自带的搜索，这样 AI 才会用这个。点「恢复」或断开，自带的就回来了。

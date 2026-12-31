@@ -1,6 +1,8 @@
 #!/bin/sh
 # Builds dist/混合搜索.app: the window, and beside it the search program that clients get a copy of.
-# MIXED_SEARCH_SIGN names a certificate to sign with; without one it is signed for this computer only.
+# Then puts it into the .dmg that people download.
+# MIXED_SEARCH_SIGN names a certificate to sign with. That is for one's own computer and makes no .dmg:
+# a certificate holds its owner's name.
 set -eu
 cd "$(dirname "$0")/.."
 export MACOSX_DEPLOYMENT_TARGET=13.0
@@ -43,3 +45,8 @@ mkdir -p dist/old
 mv "$app" dist/
 rm -rf dist/new dist/old
 echo "dist/混合搜索.app $version"
+[ "$sign" = - ] || exit 0
+image="MixedSearch-$version-macos-$(uname -m).dmg"
+/usr/bin/python3 -I scripts/dmg.py "dist/混合搜索.app" "dist/$image"
+cd dist && shasum -a 256 "$image" > "$image.sha256"
+echo "dist/$image"

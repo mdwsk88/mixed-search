@@ -22,6 +22,8 @@
 - Claude Desktop 会把 `claude_desktop_config.json` 里的 MCP 带进它的 Code 标签页，终端的 `claude` 不读这份文件。它的 Code 标签页自带的搜索由 `~/.claude/settings.json` 管，只随「Claude Code」那一行开关。网关模式另有一份 `Claude-3p` 配置，接入时一起写。
 - 界面上的分数只写实测过的，没测过就不写。搭配的分数在 `sources.rs` 的 `TOGETHER`，是各种顺序的平均。
 - 界面改完要在真窗口里看，不能只看 Chrome：WebKit 不会截断按钮自身的行数，要套一层 `span`。
+- 安装包的窗口由 `scripts/dmg.py` 直接写，不让 Finder 代写：它会把用户名和本机路径写进去。背景图只用旧的 alias 记录，多加一条 bookmark，macOS 26 就不显示图。Finder 开着路径栏时会盖住窗口最下面 28 点，那里不放字。
+- macOS 26 的程序列表不显示刚从 dmg 拖进来的程序，要打开过一次才有。空程序、普通 dmg、带证书签名都一样，不是我们能修的，所以安装窗口和 README 都写了第一次从文件夹里打开。
 - 和 JS 版对照请求时，不要滤掉看似无关的请求头：Keenable 免密钥时没有 `X-Keenable-Title` 就拒绝，当初正是被滤掉才没发现。
 
 ## 数字从哪来
@@ -33,8 +35,7 @@
 ```bash
 export PATH=$HOME/.cargo/bin:$PATH
 cargo test --workspace
-scripts/bundle.sh                         # 打包到 dist/混合搜索.app
-MIXED_SEARCH_SIGN=<证书> scripts/bundle.sh   # 用自己的证书签名，只给本机用：证书里有真名
+scripts/bundle.sh                         # 打包到 dist/：混合搜索.app，和给别人下载的 dmg
+MIXED_SEARCH_SIGN=<证书> scripts/bundle.sh   # 用自己的证书签名，只给本机用：证书里有真名，所以不出 dmg
 node scripts/golden.mjs <magpie-search-mix 的文件夹>   # 重新生成和 JS 版的对照数据
 ```
-发布用的包不带证书签名：`ditto -c -k --norsrc --noextattr --keepParent dist/混合搜索.app dist/MixedSearch-<版本>-macos-arm64.zip`

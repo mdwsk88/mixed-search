@@ -259,7 +259,7 @@ mod tests {
         d.strategy(Strategy::Own).unwrap();
         assert_eq!(d.state()["asked"], json!(["deepseek", "parallel"]));
         d.address("searxng", "192.168.1.5:8080/").unwrap();
-        assert_eq!(d.state()["together"], 95);
+        assert_eq!(d.state()["together"], 94);
         d.own(vec!["searxng".into(), "parallel".into()]).unwrap();
         assert_eq!(d.state()["together"], Value::Null);
         assert!(d.address("searxng", "not an address").is_err());

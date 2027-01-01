@@ -2,46 +2,28 @@
 
 [English](README.md)
 
-给电脑上的 AI 客户端装上同一个搜索：每次同时问两家以上的搜索源，去掉重复，一起交给 AI。默认的两家都不用密钥，打开就能用。
+**给 Claude Code、Codex 等 AI 客户端换上一个找得更全的搜索。** 每次同时问两家搜索，去掉重复再交给 AI。默认的两家都不用密钥，一键接入。
 
-目前只有 Apple 芯片的 Mac 版。
+[下载 Mac 版](https://github.com/mdwsk88/mixed-search/releases/latest)（Apple 芯片）· [80 题实测](bench/README.zh-CN.md) · MIT 开源
 
-![首页：每家单独多少分、合起来多少分，下面是搜索框](docs/home.png)
+![演示：一键接入四个 AI 客户端，搜一次，看两家各找到什么、最后给 AI 哪 6 条](docs/demo.gif)
 
-## 能做什么
+## 一家会漏，两家能补
 
-- **一键接入 AI 客户端。** 自动找出你装了哪些（Claude Code、Codex、Claude Desktop、Cursor、Antigravity、OpenCode、Kimi Code、WorkBuddy、Gemini CLI、GitHub Copilot CLI、VS Code、Windsurf、Devin、Kiro、Factory Droid、Junie），每个一个开关。改配置前先备份，只动自己那一条。
-- **几家一起问。** 一共 31 家可选。两家都找到的网页只给一次；换了网址、内容一样的也只给一次。
-- **一家出问题不耽误。** 限流、太慢或没找到时，换别家顶上。
-- **看得见过程。** 可以看每家各给了什么、哪些是几家都有的，也可以看 AI 实际拿到了什么。
-- **搭配值不值，有分数。** 测过的搜索源，单独多少分、随便怎么搭合起来多少分，都直接显示。
-
-![一次搜索：每家找到的并排放](docs/result.png)
-
-## 三种策略
-
-| | 问谁 | 默认给 AI 几条 |
-| --- | --- | --- |
-| 中英互补（默认） | Keenable + Parallel，实测中文分和英文分最高的两家 | 最多 6 条 |
-| 找得更全 | 同样两家；填了别家的密钥，就三家一起问 | 最多 10 条 |
-| 自己搭配 | 自己挑 2 到 4 家 | 最多 10 条 |
-
-条数可以改成 6、10 或 20，AI 需要更多时也能自己要。
-
-## 为什么要几家一起问
-
-小测试：80 道有明确答案的题，中文 34、英文 46，每家给 6 条。分数是「该找到的找到了多少」，满分 100。
+80 道有明确答案的题，中文 34、英文 46，都只给 AI 6 条结果。分数是「该找到的找到了多少」，满分 100。
 
 | 问谁 | 中文 | 英文 | 合计 |
 | --- | --- | --- | --- |
-| **Keenable + Parallel，合成 6 条** | 95 | 100 | **98** |
+| **Parallel + You.com** | 92 | 99 | **96** |
+| DeepSeek + You.com | 94 | 94 | 94 |
+| DeepSeek + Parallel | 92 | 93 | 93 |
 | Parallel | 91 | 95 | 93 |
-| Keenable | 92 | 93 | 93 |
 | You.com | 88 | 93 | 90 |
-| Tavily | 81 | 89 | 86 |
 | DeepSeek | 86 | 73 | 79 |
 
-2026 年 10 月和 12 月测的。其余搜索源还没测过，应用里不给它们标分数。
+搭得好能多找到几条，但不是怎么搭都更好：DeepSeek + Parallel 并不比单独用 Parallel 强。题不多，差几分只能说有希望，不能算证明。题是我自己出的，每家只问了一遍，测的是搜索结果，不是 AI 的回答。[题目、判分、脚本和不足](bench/README.zh-CN.md)都公开了，可以自己重算。
+
+> **没有列出 Keenable 和 Tavily。** 它们的服务条款（[Keenable](https://keenable.ai/terms)、[Tavily](https://www.tavily.com/terms)）限制公布评测结果，拿到授权后再加。默认组合是 Keenable + Parallel，选它们是因为都不用密钥，这里不给这个组合标分数。
 
 ## 安装
 
@@ -50,6 +32,24 @@
 3. 点「全部接入」，或者「自己选」。新开的会话生效；Claude Desktop 要重启一次。
 
 接入 Claude Code 或 Codex 时，会同时关掉它们自带的搜索，这样 AI 才会用这个。点「恢复」或断开，自带的就回来了。
+
+## 能做什么
+
+- **一键接入 AI 客户端。** 自动找出你装了哪些（Claude Code、Codex、Claude Desktop、Cursor、Antigravity、OpenCode、Kimi Code、WorkBuddy、Gemini CLI、GitHub Copilot CLI、VS Code、Windsurf、Devin、Kiro、Factory Droid、Junie），每个一个开关。改配置前先备份，只动自己那一条。
+- **几家一起问。** 一共 31 家可选。两家都找到的网页只给一次；换了网址、内容一样的也只给一次。
+- **一家出问题不耽误。** 限流、太慢或没找到时，换别家顶上。
+- **看得见过程。** 可以看每家各给了什么、哪些是几家都有的，也可以看 AI 实际拿到了什么。
+- **搭配值不值，有分数。** 测过并且能公布的搜索源，单独多少分、搭起来多少分，都直接显示。
+
+## 三种策略
+
+| | 问谁 | 默认给 AI 几条 |
+| --- | --- | --- |
+| 中英互补（默认） | Keenable + Parallel，都不用密钥 | 最多 6 条 |
+| 找得更全 | 同样两家；填了别家的密钥，就三家一起问 | 最多 10 条 |
+| 自己搭配 | 自己挑 2 到 4 家 | 最多 10 条 |
+
+条数可以改成 6、10 或 20，AI 需要更多时也能自己要。
 
 ## 使用前知道
 

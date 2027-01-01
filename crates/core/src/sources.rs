@@ -36,10 +36,9 @@ pub struct Source {
     pub cn: bool,
     /// What it found alone of what there was to find, in percent: in 34 Chinese and 46
     /// English questions, and in all; six results each (2026-10 and 2026-12). None for one
-    /// not measured.
+    /// not measured, or whose terms restrict publishing results (Keenable, Tavily).
     pub score: Option<[u8; 3]>,
-    /// The highest score of all in this language, with no key needed. The two together,
-    /// six results in all, found 98 %; the best one alone 93 %.
+    /// The one the usual mix asks for this language; it needs no key.
     pub best: Option<Lang>,
     /// Where a key is had.
     pub keys: &'static str,
@@ -60,14 +59,14 @@ const fn scored(mut x: Source, score: [u8; 3]) -> Source {
     x.score = Some(score);
     x
 }
-const fn best(mut x: Source, lang: Lang, score: [u8; 3]) -> Source {
+const fn best(mut x: Source, lang: Lang) -> Source {
     x.best = Some(lang);
-    free(scored(x, score))
+    free(x)
 }
 
 /// In the order they are offered in, and taken in by a strategy.
 pub static SOURCES: [Source; 31] = [
-    best(s("keenable", "Keenable", "https://api.keenable.ai", &["/v1/search", "/v1/search/public"], "https://keenable.ai/login"), Zh, [92, 93, 93]),
+    best(s("keenable", "Keenable", "https://api.keenable.ai", &["/v1/search", "/v1/search/public"], "https://keenable.ai/login"), Zh),
     scored(cn(s("deepseek", "DeepSeek", "https://api.deepseek.com", &["/v1/tools/search"], "https://platform.deepseek.com/api_keys")), [86, 73, 79]),
     cn(s("volcengine", "豆包搜索", "https://open.feedcoopapi.com", &["/search_api/web_search"], "https://console.volcengine.com/search-infinity/web-search")),
     cn(s("bocha", "博查", "https://api.bochaai.com", &["/v1/web-search"], "https://open.bochaai.com")),
@@ -78,8 +77,8 @@ pub static SOURCES: [Source; 31] = [
     cn(s("moonshot-cn", "Moonshot 中国站", "https://api.moonshot.cn", &["/v1/tools/search"], "https://platform.moonshot.cn/console/api-keys")),
     cn(s("stepfun", "阶跃星辰", "https://api.stepfun.com", &["/v1/search"], "https://platform.stepfun.com")),
     free(s("anysearch", "AnySearch", "https://api.anysearch.com", &["/v1/search"], "https://www.anysearch.com")),
-    best(s("parallel", "Parallel", "https://api.parallel.ai", &["/v1/search", "/mcp"], "https://platform.parallel.ai"), En, [91, 95, 93]),
-    scored(s("tavily", "Tavily", "https://api.tavily.com", &["/search"], "https://app.tavily.com"), [81, 89, 86]),
+    best(scored(s("parallel", "Parallel", "https://api.parallel.ai", &["/v1/search", "/mcp"], "https://platform.parallel.ai"), [91, 95, 93]), En),
+    s("tavily", "Tavily", "https://api.tavily.com", &["/search"], "https://app.tavily.com"),
     s("exa", "Exa", "https://api.exa.ai", &["/search"], "https://dashboard.exa.ai/api-keys"),
     s("brave", "Brave Search", "https://api.search.brave.com", &["/res/v1/web/search"], "https://api-dashboard.search.brave.com/app/keys"),
     s("firecrawl", "Firecrawl", "https://api.firecrawl.dev", &["/v2/search"], "https://www.firecrawl.dev/app/api-keys"),
@@ -100,38 +99,16 @@ pub static SOURCES: [Source; 31] = [
     Source { free: true, needs_address: true, ..s("searxng", "SearXNG", "", &["/search"], "https://docs.searxng.org") },
 ];
 
-/// What the measured ones found together, in percent of the same questions: with six results
-/// in all and with ten, over every order they may be asked in. The two best are in the order
-/// the usual mix has.
-static TOGETHER: [(&[&str], [u8; 2]); 25] = [
-    (&["keenable", "parallel"], [98, 99]),
-    (&["keenable", "deepseek"], [90, 94]),
-    (&["keenable", "tavily"], [94, 97]),
-    (&["keenable", "you"], [93, 96]),
-    (&["deepseek", "parallel"], [92, 95]),
-    (&["deepseek", "tavily"], [88, 93]),
+/// What the ones with a score found together, in percent of the same questions: with six results
+/// in all and with ten, over every order they may be asked in.
+static TOGETHER: [(&[&str], [u8; 2]); 4] = [
+    (&["deepseek", "parallel"], [93, 94]),
     (&["deepseek", "you"], [94, 95]),
-    (&["parallel", "tavily"], [95, 96]),
     (&["parallel", "you"], [96, 96]),
-    (&["tavily", "you"], [93, 96]),
-    (&["keenable", "deepseek", "parallel"], [93, 97]),
-    (&["keenable", "deepseek", "tavily"], [92, 96]),
-    (&["keenable", "deepseek", "you"], [95, 96]),
-    (&["keenable", "parallel", "tavily"], [94, 98]),
-    (&["keenable", "parallel", "you"], [96, 98]),
-    (&["keenable", "tavily", "you"], [94, 97]),
-    (&["deepseek", "parallel", "tavily"], [93, 95]),
     (&["deepseek", "parallel", "you"], [95, 97]),
-    (&["deepseek", "tavily", "you"], [92, 96]),
-    (&["parallel", "tavily", "you"], [96, 98]),
-    (&["keenable", "deepseek", "parallel", "tavily"], [93, 96]),
-    (&["keenable", "deepseek", "parallel", "you"], [95, 96]),
-    (&["keenable", "deepseek", "tavily", "you"], [94, 96]),
-    (&["keenable", "parallel", "tavily", "you"], [95, 98]),
-    (&["deepseek", "parallel", "tavily", "you"], [95, 97]),
 ];
 
-/// The score of a mix that gives an AI so many results; None where one of them isn't measured.
+/// The score of a mix that gives an AI so many results; None where one of them has no score.
 pub fn together(ids: &[&str], give: usize) -> Option<u8> {
     let (_, score) = TOGETHER.iter().find(|(set, _)| set.len() == ids.len() && set.iter().all(|id| ids.contains(id)))?;
     Some(score[(give >= 10) as usize])

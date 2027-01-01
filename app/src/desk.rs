@@ -225,7 +225,7 @@ mod tests {
     fn it_works_untouched_and_says_no_key() {
         let (d, dir) = desk("state");
         let s = d.state();
-        assert_eq!((&s["strategy"], &s["asked"], &s["together"]), (&json!("both"), &json!(["keenable", "parallel"]), &json!(98)));
+        assert_eq!((&s["strategy"], &s["asked"], &s["together"]), (&json!("both"), &json!(["keenable", "parallel"]), &Value::Null));
         assert_eq!(s["clients"].as_array().unwrap().len(), 2);
         assert!(!dir.join("ours").exists(), "looking wrote something");
         assert_eq!((&s["give"], &s["usual"]), (&Value::Null, &json!(6)));

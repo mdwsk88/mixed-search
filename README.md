@@ -2,46 +2,28 @@
 
 [中文说明](README.zh-CN.md)
 
-One search for all the AI clients on your computer. Each search asks two or more search engines at once and gives the AI their results together, with the repeats taken out. The two engines it starts with need no key, so it works as soon as you open it.
+**A search that finds more, for Claude Code, Codex and the other AI clients on your Mac.** It asks two search engines at once, takes out the repeats and gives the AI the rest. The two it starts with need no key, and one click connects your clients.
 
-A small app for Macs with Apple silicon. Its window is in Chinese (混合搜索).
+[Download for Mac](https://github.com/mdwsk88/mixed-search/releases/latest) (Apple silicon; the window is in Chinese for now) · [The 80-question test](bench/README.md) · MIT
 
-![The window: what each engine scores alone, what they score together, and a search box](docs/home.png)
+![Connecting four AI clients with one click, then a search: what each engine found, and the six results the AI is given](docs/demo.gif)
 
-## What it does
+## What one misses, another may find
 
-- **Connects your AI clients.** It finds the ones you have (Claude Code, Codex, Claude Desktop, Cursor, Antigravity, OpenCode, Kimi Code, WorkBuddy, Gemini CLI, GitHub Copilot CLI, VS Code, Windsurf, Devin, Kiro, Factory Droid, Junie) and gives each a switch. It keeps a copy of a client's settings before it changes them, and touches only its own entry.
-- **Asks several engines at once.** There are 31 to choose from. A page two of them found is passed on once, and so is the same text under another address.
-- **Goes on when one fails.** One that is rate limited, too slow or finds nothing gives its place to another.
-- **Shows what each engine gave**, what several of them found, and what the AI gets of it.
-- **Says what a mix is worth.** For the engines we measured, it shows the score of each alone and of any mix of them.
-
-![A search: what each engine found, side by side](docs/result.png)
-
-## Three ways to mix
-
-| | Who is asked | Results for the AI, unless you say otherwise |
-| --- | --- | --- |
-| 中英互补, the usual one | Keenable and Parallel, the best on our Chinese and our English questions | up to 6 |
-| 找得更全 | the same two, and a third if you add its key | up to 10 |
-| 自己搭配 | two to four that you pick | up to 10 |
-
-You can have 6, 10 or 20 instead. An AI can also ask for more itself.
-
-## Why more than one
-
-A small test: 80 questions with a known answer, 34 in Chinese and 46 in English, six results each. The score is how much of what there was to find was found.
+80 questions with a known answer, 34 in Chinese and 46 in English, and six results for the AI each time. The score is how much of what there was to find was found, out of 100.
 
 | Asked | Chinese | English | All |
 | --- | --- | --- | --- |
-| **Keenable and Parallel, 6 results in all** | 95 | 100 | **98** |
+| **Parallel and You.com** | 92 | 99 | **96** |
+| DeepSeek and You.com | 94 | 94 | 94 |
+| DeepSeek and Parallel | 92 | 93 | 93 |
 | Parallel | 91 | 95 | 93 |
-| Keenable | 92 | 93 | 93 |
 | You.com | 88 | 93 | 90 |
-| Tavily | 81 | 89 | 86 |
 | DeepSeek | 86 | 73 | 79 |
 
-Measured in October and December 2026. The other engines haven't been measured, and the app gives them no score.
+A good pair finds a little more, but not every pair does: DeepSeek and Parallel did no better than Parallel alone. With so few questions, a few points are promising, not proof. I wrote the questions, each engine was asked once, and it scores the search, not the AI's answer. [The questions, marks, script and limits](bench/README.md) are all here to check.
+
+> **Keenable and Tavily are left out.** Their terms of service ([Keenable](https://keenable.ai/terms), [Tavily](https://www.tavily.com/terms)) restrict publishing test results, so they will be added once they allow it. The usual pair is Keenable and Parallel because neither needs a key; no score is given for it here.
 
 ## Install
 
@@ -50,6 +32,24 @@ Measured in October and December 2026. The other engines haven't been measured, 
 3. Click 全部接入 to connect every client, or 自己选 to choose. New sessions have the search; Claude Desktop needs a restart.
 
 Connecting Claude Code or Codex also turns off its own web search, so that this one is used. 恢复 turns it back on, and so does disconnecting.
+
+## What it does
+
+- **Connects your AI clients.** It finds the ones you have (Claude Code, Codex, Claude Desktop, Cursor, Antigravity, OpenCode, Kimi Code, WorkBuddy, Gemini CLI, GitHub Copilot CLI, VS Code, Windsurf, Devin, Kiro, Factory Droid, Junie) and gives each a switch. It keeps a copy of a client's settings before it changes them, and touches only its own entry.
+- **Asks several engines at once.** There are 31 to choose from. A page two of them found is passed on once, and so is the same text under another address.
+- **Goes on when one fails.** One that is rate limited, too slow or finds nothing gives its place to another.
+- **Shows what each engine gave**, what several of them found, and what the AI gets of it.
+- **Says what a mix is worth.** For the engines we measured and may publish, it shows the score of each alone and of any mix of them.
+
+## Three ways to mix
+
+| | Who is asked | Results for the AI, unless you say otherwise |
+| --- | --- | --- |
+| 中英互补, the usual one | Keenable and Parallel, which need no key | up to 6 |
+| 找得更全 | the same two, and a third if you add its key | up to 10 |
+| 自己搭配 | two to four that you pick | up to 10 |
+
+You can have 6, 10 or 20 instead. An AI can also ask for more itself.
 
 ## Good to know
 

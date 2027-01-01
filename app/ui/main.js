@@ -14,9 +14,9 @@ const tried = {} // how the last test of a source went
 const HOW_MANY = ["", "一家", "两家", "三家", "四家"]
 const MOST = 4
 const STRATEGIES = {
-  both: ["中英互补", () => "中文、英文得分最高的两家。分数是 80 道题的实测，满分 100。"],
+  both: ["中英互补", () => "两家都不用密钥，中文、英文都能搜。分数是 80 道题的实测；Keenable 的条款限制公布，所以没写。"],
   more: ["找得更全", () => desk.asked.length > 2 ? "三家一起问，多给几条，适合做调研。" : "还是这两家，多给几条。填了第三家的密钥，就三家一起问。"],
-  own: ["自己搭配", () => "点色块换一家，最多四家。没有分数的还没测过。"],
+  own: ["自己搭配", () => "点色块换一家，最多四家。没有分数的，是还没测完或没测过，或条款限制公布。"],
 }
 /** How many results an AI is given, to choose from. */
 const GIVE = [6, 10, 20]
@@ -102,7 +102,7 @@ function home() {
   const { asked, strategy, together } = desk, own = strategy === "own"
   $("stage").className = `n${asked.length}` + (own ? " own" : "") + ($("stage").classList.contains("new") ? " new" : "")
   $("discs").replaceChildren(...asked.map((id, i) => {
-    const e = engine(id), disc = button(`disc c${i}`, () => choose(i), h("span", { class: "name" }, e.name), e.score ? points(e.score[2]) : h("span", { class: "untold" }, "还没测过"))
+    const e = engine(id), disc = button(`disc c${i}`, () => choose(i), h("span", { class: "name" }, e.name), e.score ? points(e.score[2]) : h("span", { class: "untold" }, "暂无分数"))
     disc.dataset.f = `disc-${i}`
     disc.title = "换一家"
     disc.setAttribute("aria-label", `${e.name}${e.score ? `，单独 ${e.score[2]} 分` : ""}，点一下换一家`)
@@ -230,7 +230,7 @@ function engines() {
   $("engines-title").textContent = slot === null ? "引擎与密钥" : taken ? `把 ${name(taken)} 换成` : "再加一家"
   $("engines-about").textContent = slot === null
     ? `你搜的内容会发给正在用的搜索源${desk.strategy === "own" ? "" : "，有一家出问题时也会发给替补"}。密钥只存在这台电脑上，不会再显示出来。`
-    : "分数是 80 道题的实测，满分 100。没有分数的还没测过。"
+    : "分数是 80 道题的实测，满分 100。Keenable 和 Tavily 的条款限制公布，其他没有分数的还没测完或没测过。"
   const list = desk.engines, used = asked.map(engine), rest = list.filter((e) => !asked.includes(e.id))
   const group = (title, of) => of.length > 0 && h("div", { class: "group" }, h("div", { class: "heads" }, h("b", {}, title), h("span", {}, "中文"), h("span", {}, "英文")), of.map(row))
   // what is being typed outlives a change elsewhere
